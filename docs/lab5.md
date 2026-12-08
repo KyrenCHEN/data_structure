@@ -17,7 +17,14 @@
 
 ## 起始模板
 
-本次不提供起始模板代码。四个算法此前的实验均已涉及过类似的基础写法（建树、数组操作、分治递归），直接参照 `template/`（Python 版 `platform-python/template/`，C 版 `platform-c/template/`）这个空白模板从头实现即可。
+本次提供四个半成品起始模板，分别对应四个插件，均非空白模板：
+
+- `lab5_bst_starter`（Python 版位于 `platform-python/lab5_bst_starter/plugin.py`，C 版位于 `platform-c/lab5_bst_starter/bst_plugin.c`）：节点结构和整体流程已经搭好，标注为 `TODO` 的部分是插入和查找的递归逻辑。
+- `lab5_binary_search_starter`（Python 版位于 `platform-python/lab5_binary_search_starter/plugin.py`，C 版位于 `platform-c/lab5_binary_search_starter/binary_search_plugin.c`）：输入解析已经写好，标注为 `TODO` 的部分是二分查找的主循环。
+- `lab5_selection_sort_starter`（Python 版位于 `platform-python/lab5_selection_sort_starter/plugin.py`，C 版位于 `platform-c/lab5_selection_sort_starter/selection_sort_plugin.c`）：外层循环框架已经搭好，标注为 `TODO` 的部分是内层找最小值和交换的逻辑。
+- `lab5_quick_sort_starter`（Python 版位于 `platform-python/lab5_quick_sort_starter/plugin.py`，C 版位于 `platform-c/lab5_quick_sort_starter/quick_sort_plugin.c`）：递归框架和分区函数的外壳已经搭好，标注为 `TODO` 的部分是分区过程中按基准值比较、交换元素的逻辑。
+
+完成作业时，将四个起始模板目录分别复制到 `plugins/` 下并重命名，再按各自的 `TODO` 提示补全代码。四个插件需各自独立提交。
 
 ## 输入输出格式
 
@@ -80,7 +87,7 @@
 3. 确认整个平台能一次性启动，菜单里能看到全部插件（实验一到五，一共应有若干个插件，具体数量取决于你每次实验是否都拆成了多个插件），依次手动运行一遍确认每个都还能正常工作——整合过程中改名、移动文件，容易把某个插件改出 bug 或者造成 `name` 重名冲突，提交前必须自查一遍。
 4. 确认无误后，将整个平台目录（包含核心文件、`plugins/` 下的全部插件）打包提交，不再像前四次那样排除平台核心文件。打包前清理掉编译产物和缓存文件（C 版的 `platform` 可执行文件、Python 版的 `__pycache__` 目录），这些不需要带上。
 
-整合之后如果发现某次实验的插件当初就有问题，顺手修好；但本次评分仍以新写的四个插件是否通过测试数据为主，整合是否完整、能否一次性跑起来是附加的检查项。
+整合进来的插件要全部调试到能正常工作，不是简单堆进 `plugins/` 就算完事。之前实验里存在的问题，这次一并修好。
 
 ## 遇到问题
 
